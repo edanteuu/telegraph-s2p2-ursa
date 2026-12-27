@@ -1,10 +1,15 @@
 {
- "checked_at_utc": "2026-12-27T04:36:41.503105+00:00",
+ "checked_at_utc": "2026-12-27T05:03:00.883214+00:00",
  "submitter": "0x880796874275bb272e0Ae72d32e5978416c007a6",
  "per_intent": {
   "MEDIA_FORENSIC_VERIFY_GENERAL": {
    "count": 180,
    "api_count": 180,
+   "manifest_rows": 180,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 180,
+   "rejected": 0,
    "status": {
     "quarantine": 180
    },
@@ -15,19 +20,29 @@
   "IMAGE_CAPTIONING_GENERAL": {
    "count": 190,
    "api_count": 190,
+   "manifest_rows": 190,
+   "eligible": 0,
+   "admitted": 96,
+   "quarantine": 94,
+   "rejected": 0,
    "status": {
-    "quarantine": 129,
-    "admitted": 61
+    "quarantine": 94,
+    "admitted": 96
    },
    "reason": {
-    "material_check_pending": 93,
-    "needs_review": 36,
-    "None": 61
+    "material_check_pending": 42,
+    "needs_review": 52,
+    "None": 96
    }
   },
   "SOCIAL_BOT_DETECTION_GENERAL": {
    "count": 200,
    "api_count": 200,
+   "manifest_rows": 200,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 200,
+   "rejected": 0,
    "status": {
     "quarantine": 200
    },
@@ -38,6 +53,11 @@
   "LIVE_PORT_CONGESTION_GENERAL": {
    "count": 220,
    "api_count": 220,
+   "manifest_rows": 220,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 220,
+   "rejected": 0,
    "status": {
     "quarantine": 220
    },
@@ -48,6 +68,11 @@
   "PACKAGE_STATUS_GENERAL": {
    "count": 230,
    "api_count": 230,
+   "manifest_rows": 230,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 230,
+   "rejected": 0,
    "status": {
     "quarantine": 230
    },
@@ -58,6 +83,11 @@
   "DELIVERY_WINDOW_VERIFY_GENERAL": {
    "count": 240,
    "api_count": 240,
+   "manifest_rows": 240,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 240,
+   "rejected": 0,
    "status": {
     "quarantine": 240
    },
@@ -68,6 +98,11 @@
   "SHIP_RATE_ETA_GENERAL": {
    "count": 245,
    "api_count": 245,
+   "manifest_rows": 245,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 245,
+   "rejected": 0,
    "status": {
     "quarantine": 245
    },
@@ -78,6 +113,11 @@
   "SKU_IN_STOCK_GENERAL": {
    "count": 260,
    "api_count": 260,
+   "manifest_rows": 260,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 260,
+   "rejected": 0,
    "status": {
     "quarantine": 260
    },
@@ -88,6 +128,11 @@
   "VESSEL_TELEMETRY_VERIFY_GENERAL": {
    "count": 270,
    "api_count": 270,
+   "manifest_rows": 270,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 270,
+   "rejected": 0,
    "status": {
     "quarantine": 270
    },
@@ -98,6 +143,11 @@
   "DATACENTER_TELEMETRY_VERIFY_GENERAL": {
    "count": 285,
    "api_count": 285,
+   "manifest_rows": 285,
+   "eligible": 103,
+   "admitted": 0,
+   "quarantine": 182,
+   "rejected": 0,
    "status": {
     "eligible": 103,
     "quarantine": 182
@@ -110,6 +160,11 @@
   "NEWS_SEARCH_GENERAL": {
    "count": 310,
    "api_count": 310,
+   "manifest_rows": 310,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 310,
+   "rejected": 0,
    "status": {
     "quarantine": 310
    },
@@ -120,6 +175,11 @@
   "LIVE_SHELF_PRICE_GENERAL": {
    "count": 325,
    "api_count": 325,
+   "manifest_rows": 325,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 325,
+   "rejected": 0,
    "status": {
     "quarantine": 325
    },
@@ -130,6 +190,11 @@
   "REGRESSION_VERIFY_GENERAL": {
    "count": 330,
    "api_count": 330,
+   "manifest_rows": 330,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 330,
+   "rejected": 0,
    "status": {
     "quarantine": 330
    },
@@ -140,6 +205,11 @@
   "CODE_GENERATION_GENERAL": {
    "count": 550,
    "api_count": 550,
+   "manifest_rows": 550,
+   "eligible": 503,
+   "admitted": 0,
+   "quarantine": 47,
+   "rejected": 0,
    "status": {
     "eligible": 503,
     "quarantine": 47
@@ -152,6 +222,11 @@
   "CODE_REVIEW_GENERAL": {
    "count": 520,
    "api_count": 520,
+   "manifest_rows": 500,
+   "eligible": 316,
+   "admitted": 0,
+   "quarantine": 163,
+   "rejected": 41,
    "status": {
     "quarantine": 163,
     "eligible": 316,
@@ -167,6 +242,11 @@
   "WASH_TRADING_DETECTION_GENERAL": {
    "count": 450,
    "api_count": 450,
+   "manifest_rows": 450,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 450,
+   "rejected": 0,
    "status": {
     "quarantine": 450
    },
@@ -177,6 +257,11 @@
   "RESEARCH_SYNTHESIS_GENERAL": {
    "count": 400,
    "api_count": 400,
+   "manifest_rows": 400,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 400,
+   "rejected": 0,
    "status": {
     "quarantine": 400
    },
@@ -187,6 +272,11 @@
   "LANGUAGE_TRANSLATION_GENERAL": {
    "count": 400,
    "api_count": 400,
+   "manifest_rows": 400,
+   "eligible": 0,
+   "admitted": 0,
+   "quarantine": 400,
+   "rejected": 0,
    "status": {
     "quarantine": 400
    },
@@ -196,16 +286,23 @@
   }
  },
  "total_status": {
-  "quarantine": 4581,
-  "admitted": 61,
+  "quarantine": 4546,
+  "admitted": 96,
   "eligible": 922,
   "rejected": 41
  },
  "total_reason": {
-  "material_check_pending": 3918,
-  "needs_review": 663,
-  "None": 983,
+  "material_check_pending": 3867,
+  "needs_review": 679,
+  "None": 1018,
   "off_intent": 41
  },
- "total_rows": 5605
+ "total_rows": 5605,
+ "totals": {
+  "eligible": 922,
+  "admitted": 96,
+  "quarantine": 4546,
+  "rejected": 41,
+  "total": 5605
+ }
 }
