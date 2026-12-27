@@ -1,0 +1,546 @@
+{
+ "base_url": "https://ursa-miners.bossasdav1.workers.dev",
+ "count": 60,
+ "miners": [
+  {
+   "id": 7196,
+   "slug": "ursa-asx-stock-price",
+   "intent": "STOCK_PRICE_ASX_EQUITY",
+   "endpoint": "/v1/stock-asx",
+   "upstream": "Yahoo Finance chart API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-asx-stock-price.yaml",
+   "yaml_sha256": "c69c2eea64c7f9271dc09a01fbe4c6ea746325b310bab7df42e8d71f574f325c"
+  },
+  {
+   "id": 7197,
+   "slug": "ursa-us-stock-price",
+   "intent": "STOCK_PRICE_US_EQUITY",
+   "endpoint": "/v1/stock-us",
+   "upstream": "Yahoo Finance chart API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-us-stock-price.yaml",
+   "yaml_sha256": "dd15ca9d2921bc54c07b462ec4a2b7ef547b034cad9beb807f9ad9224888272c"
+  },
+  {
+   "id": 7198,
+   "slug": "ursa-fx-eur-rate",
+   "intent": "FX_NOW_EUR",
+   "endpoint": "/v1/fx-eur",
+   "upstream": "ExchangeRate-API + Frankfurter/ECB",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-fx-eur-rate.yaml",
+   "yaml_sha256": "f8d3304410d3a4b5f55f4206df9c9dcdb95ae81602a6e2bda8193e5750d1b978"
+  },
+  {
+   "id": 7199,
+   "slug": "ursa-fx-cad-rate",
+   "intent": "FX_NOW_CAD",
+   "endpoint": "/v1/fx-cad",
+   "upstream": "ExchangeRate-API + Frankfurter/ECB",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-fx-cad-rate.yaml",
+   "yaml_sha256": "0f27860311672908db2cb7aed42ece3cd0085ce475a250cd9e8a882f09960b86"
+  },
+  {
+   "id": 7200,
+   "slug": "ursa-fx-sek-rate",
+   "intent": "FX_NOW_SEK",
+   "endpoint": "/v1/fx-sek",
+   "upstream": "ExchangeRate-API + Frankfurter/ECB",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-fx-sek-rate.yaml",
+   "yaml_sha256": "507ba9ca691bc355e2d1e75105cdc0ac0e7f79c004e0c944940ce668c6e20d4a"
+  },
+  {
+   "id": 7201,
+   "slug": "ursa-currency-convert",
+   "intent": "CURRENCY_EXCHANGE_CONVERT",
+   "endpoint": "/v1/fx-convert",
+   "upstream": "Yahoo Finance spot + ExchangeRate-API + Frankfurter/ECB median",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-currency-convert.yaml",
+   "yaml_sha256": "d4f4a1a846f88fe8a2466f8a44b7e28d6502fb00317e102692f9b720ff545ea6"
+  },
+  {
+   "id": 7202,
+   "slug": "ursa-crypto-spot-price",
+   "intent": "CRYPTO_PRICE_USD",
+   "endpoint": "/v1/crypto-price",
+   "upstream": "Coinbase + Kraken + Binance public tickers",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-crypto-spot-price.yaml",
+   "yaml_sha256": "e730e524498cf4913a57dc05adc02026f9698f5d8cdd044c1a5873a3d9da3f58"
+  },
+  {
+   "id": 7203,
+   "slug": "ursa-weather-temperature",
+   "intent": "WEATHER_CHECK_TEMPERATURE",
+   "endpoint": "/v1/weather-temperature",
+   "upstream": "Open-Meteo geocoding + forecast API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-weather-temperature.yaml",
+   "yaml_sha256": "f54b826f70231bb89f194fd92e4406faac4140a2b9ec92c7528754d5479791d0"
+  },
+  {
+   "id": 7204,
+   "slug": "ursa-cve-cvss-score",
+   "intent": "CVE_LOOKUP_CVSS",
+   "endpoint": "/v1/cve-cvss",
+   "upstream": "NIST NVD API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-cve-cvss-score.yaml",
+   "yaml_sha256": "0943b2fca1c1438ecb9f0f419f32df68ca1101d9380bab5f06d06b66c63a5579"
+  },
+  {
+   "id": 7205,
+   "slug": "ursa-ssl-cert-check",
+   "intent": "SSL_VERIFICATION_CERT",
+   "endpoint": "/v1/ssl-cert",
+   "upstream": "Live TLS handshake + CertSpotter",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-ssl-cert-check.yaml",
+   "yaml_sha256": "c952969542a58a1aa1374021b829594b298ae2e931468043f1602b1e5d2ce891"
+  },
+  {
+   "id": 7206,
+   "slug": "ursa-weather-forecast",
+   "intent": "WEATHER_FORECAST_GENERAL",
+   "endpoint": "/v1/weather-forecast",
+   "upstream": "Open-Meteo forecast API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-weather-forecast.yaml",
+   "yaml_sha256": "a29e53faf4c9fde83b05bcdbccd39a29cd18f166cafb6f6dd061d2b1a0ba2ec6"
+  },
+  {
+   "id": 7207,
+   "slug": "ursa-weather-verify",
+   "intent": "WEATHER_FORECAST_VERIFY_GENERAL",
+   "endpoint": "/v1/weather-verify",
+   "upstream": "Open-Meteo observations",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-weather-verify.yaml",
+   "yaml_sha256": "d2df1d7cb0f2c120edf421e46e6c4f0783006eba8f49fa84b43ceb49485ee32c"
+  },
+  {
+   "id": 7208,
+   "slug": "ursa-air-quality",
+   "intent": "AIR_QUALITY_INDEX_GENERAL",
+   "endpoint": "/v1/air-quality",
+   "upstream": "Open-Meteo air-quality API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-air-quality.yaml",
+   "yaml_sha256": "85a1ac4a5ba3b5f4e692cf7745b52b6dd749277626ae3f6fc9bd45a992cce1c2"
+  },
+  {
+   "id": 7209,
+   "slug": "ursa-storm-alerts",
+   "intent": "STORM_ALERT_GENERAL",
+   "endpoint": "/v1/storm-alert",
+   "upstream": "US National Weather Service API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-storm-alerts.yaml",
+   "yaml_sha256": "22d4c187b67358a9dd1423a4d504cd1cc8ca1bffd1b825fff7fd5054f4f5ee51"
+  },
+  {
+   "id": 7210,
+   "slug": "ursa-eth-gas-price",
+   "intent": "GAS_PRICE_GENERAL",
+   "endpoint": "/v1/gas-price",
+   "upstream": "Public Ethereum RPC",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-eth-gas-price.yaml",
+   "yaml_sha256": "575a35be1d4a1dcf55c18f4833c086d96214ac68014af5793665323b6ca6c720"
+  },
+  {
+   "id": 7211,
+   "slug": "ursa-wallet-balance",
+   "intent": "WALLET_BALANCE_CHECK_GENERAL",
+   "endpoint": "/v1/wallet-balance",
+   "upstream": "Public Ethereum RPC",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-wallet-balance.yaml",
+   "yaml_sha256": "e771b6781159acb5c9fef688b683e3ec4cc6c92dc8ab828e72d793d4a0f048dc"
+  },
+  {
+   "id": 7212,
+   "slug": "ursa-onchain-tx-lookup",
+   "intent": "ONCHAIN_TX_LOOKUP_GENERAL",
+   "endpoint": "/v1/onchain-tx",
+   "upstream": "Public Ethereum RPC",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-onchain-tx-lookup.yaml",
+   "yaml_sha256": "32e14410d9597d4958fd8c9ca563b9402b3f39aeef5338fa727948ca229ce7fe"
+  },
+  {
+   "id": 7213,
+   "slug": "ursa-token-total-supply",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "endpoint": "/v1/token-supply",
+   "upstream": "Public Ethereum RPC eth_call",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-token-total-supply.yaml",
+   "yaml_sha256": "b9821dd7d8f2dfa7ab8d93429b983513985ec213f1779545e3f459f5708c3645"
+  },
+  {
+   "id": 7214,
+   "slug": "ursa-onchain-metrics",
+   "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+   "endpoint": "/v1/onchain-metric",
+   "upstream": "Ethereum RPC + Blockchair",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-onchain-metrics.yaml",
+   "yaml_sha256": "580c5b1d5ad44797e4f915fa89054aa6cb29bd0cf0ad3bbb40ef85296f1b0983"
+  },
+  {
+   "id": 7215,
+   "slug": "ursa-mining-hashprice",
+   "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+   "endpoint": "/v1/mining-hashprice",
+   "upstream": "mempool.space + Coinbase",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-mining-hashprice.yaml",
+   "yaml_sha256": "988a6ed22b06af4f2714ce9f06c6f28ff7e5dfbe86223221617534b31ec34163"
+  },
+  {
+   "id": 7216,
+   "slug": "ursa-validator-performance",
+   "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+   "endpoint": "/v1/validator-performance",
+   "upstream": "Ethereum beacon API publicnode",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-validator-performance.yaml",
+   "yaml_sha256": "65776c04f1c27e2bf19d35526660610e67dbcaa7a04e6f038c8f47789965cc18"
+  },
+  {
+   "id": 7217,
+   "slug": "ursa-defi-tvl",
+   "intent": "TVL_LOOKUP_GENERAL",
+   "endpoint": "/v1/tvl-lookup",
+   "upstream": "DefiLlama API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-defi-tvl.yaml",
+   "yaml_sha256": "520d2707db57b92eff50c57b2cbe49d39aca0c77b6e50649673c347f2f4978ac"
+  },
+  {
+   "id": 7218,
+   "slug": "ursa-crypto-yield",
+   "intent": "CRYPTO_YIELD_RATE_GENERAL",
+   "endpoint": "/v1/crypto-yield",
+   "upstream": "DefiLlama yields API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-crypto-yield.yaml",
+   "yaml_sha256": "0c915b50fa9b65e95c04289c97449cd839e483e0586a44c3d07232537c6759ed"
+  },
+  {
+   "id": 7219,
+   "slug": "ursa-dex-liquidity",
+   "intent": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
+   "endpoint": "/v1/liquidity-depth",
+   "upstream": "DexScreener API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-dex-liquidity.yaml",
+   "yaml_sha256": "ace0f6814a3043efbe94fb358be165526839ae1d5ae7bf05b0cd5f44d05e946f"
+  },
+  {
+   "id": 7220,
+   "slug": "ursa-dns-lookup",
+   "intent": "DNS_RECORD_LOOKUP_GENERAL",
+   "endpoint": "/v1/dns-lookup",
+   "upstream": "Google Public DNS-over-HTTPS",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-dns-lookup.yaml",
+   "yaml_sha256": "c1a42681ab09ece4171e38e844def773e3db45612303e8f6136880f1a812b152"
+  },
+  {
+   "id": 7221,
+   "slug": "ursa-email-security",
+   "intent": "EMAIL_SECURITY_GENERAL",
+   "endpoint": "/v1/email-security",
+   "upstream": "Google Public DNS-over-HTTPS",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-email-security.yaml",
+   "yaml_sha256": "f491cc4fd841297da434fd001f3c3976fb68ca335d9190e2af0548ed7af802fb"
+  },
+  {
+   "id": 7222,
+   "slug": "ursa-ip-geolocation",
+   "intent": "IP_GEOLOCATION_GENERAL",
+   "endpoint": "/v1/ip-geolocation",
+   "upstream": "ipquery.io + ipinfo.io + ipwho.is fallbacks",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-ip-geolocation.yaml",
+   "yaml_sha256": "dc42355bc8d335cfd19f2a35fb6584256927df380d107296c9ed33e48842ecaf"
+  },
+  {
+   "id": 7223,
+   "slug": "ursa-threat-ip-reputation",
+   "intent": "THREAT_IP_REPUTATION_GENERAL",
+   "endpoint": "/v1/threat-ip",
+   "upstream": "Shodan InternetDB",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-threat-ip-reputation.yaml",
+   "yaml_sha256": "2c2929925034daaf1a4cf1810457cd39146b84a58c77c7fcb7ccc8874a5e7e85"
+  },
+  {
+   "id": 7224,
+   "slug": "ursa-port-scan-audit",
+   "intent": "PORT_SCAN_AUDIT_GENERAL",
+   "endpoint": "/v1/port-scan",
+   "upstream": "Shodan InternetDB passive",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-port-scan-audit.yaml",
+   "yaml_sha256": "00111d06ab28c7d3cd6ed7897c58ad958ad4a2565f577464a138597a8fa6faf2"
+  },
+  {
+   "id": 7225,
+   "slug": "ursa-vuln-triage",
+   "intent": "VULNERABILITY_TRIAGE_GENERAL",
+   "endpoint": "/v1/vuln-triage",
+   "upstream": "NIST NVD API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-vuln-triage.yaml",
+   "yaml_sha256": "45ea9074cb9fa3c51439d23b2c7d6e146251eb4791ef18b9a3f6beafc81fe880"
+  },
+  {
+   "id": 7226,
+   "slug": "ursa-package-security-review",
+   "intent": "SECURITY_REVIEW_GENERAL",
+   "endpoint": "/v1/security-review",
+   "upstream": "OSV.dev API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-package-security-review.yaml",
+   "yaml_sha256": "2e169e003e5d1e85a4e97e899cb7d57f4cf40ecf5f4a042d07771c679dee976a"
+  },
+  {
+   "id": 7227,
+   "slug": "ursa-malware-hash-check",
+   "intent": "MALWARE_DETECTION_HASH",
+   "endpoint": "/v1/malware-hash",
+   "upstream": "CIRCL hashlookup",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-malware-hash-check.yaml",
+   "yaml_sha256": "9e176c981df87803aaa43b22a74140bf093bcfd364effa2667ed06040dae53e7"
+  },
+  {
+   "id": 7228,
+   "slug": "ursa-threat-intel-indicator",
+   "intent": "THREAT_INTELLIGENCE_INDICATOR",
+   "endpoint": "/v1/threat-intel",
+   "upstream": "Have I Been Pwned + DNS + InternetDB",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-threat-intel-indicator.yaml",
+   "yaml_sha256": "57ecf280db9a81005557be381ebd06729861810278293a5d2a3fdfef3d865485"
+  },
+  {
+   "id": 7229,
+   "slug": "ursa-url-safety",
+   "intent": "URL_SAFE_GENERAL",
+   "endpoint": "/v1/url-safe",
+   "upstream": "urlscan.io + live TLS",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-url-safety.yaml",
+   "yaml_sha256": "a11705fc39a47c0e2e26749deaeadf544e98f315a429ceb939d1a79b2ddeb79b"
+  },
+  {
+   "id": 7230,
+   "slug": "ursa-url-scan-history",
+   "intent": "URL_SCAN_VERDICT",
+   "endpoint": "/v1/url-scan",
+   "upstream": "urlscan.io search API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-url-scan-history.yaml",
+   "yaml_sha256": "6a9f0c897fa8a1e15e68ec2c9ddae2411f6da9be07e5205364173c5cd3d7d709"
+  },
+  {
+   "id": 7231,
+   "slug": "ursa-academic-search",
+   "intent": "ACADEMIC_SEARCH_GENERAL",
+   "endpoint": "/v1/academic-search",
+   "upstream": "Crossref + Europe PMC",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-academic-search.yaml",
+   "yaml_sha256": "2aef35af8c742a347620e18fba66357591ea7ad6c3f5525c75b059d7b30ccadd"
+  },
+  {
+   "id": 7232,
+   "slug": "ursa-research-query",
+   "intent": "RESEARCH_QUERY_GENERAL",
+   "endpoint": "/v1/research-query",
+   "upstream": "Crossref API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-research-query.yaml",
+   "yaml_sha256": "dd1d995d41e06c4525c142df93ec8b01e13817bb2fe5a73e213cb56535db7ff7"
+  },
+  {
+   "id": 7233,
+   "slug": "ursa-research-synthesis",
+   "intent": "RESEARCH_SYNTHESIS_GENERAL",
+   "endpoint": "/v1/research-synthesis",
+   "upstream": "Europe PMC",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-research-synthesis.yaml",
+   "yaml_sha256": "6a4090ee0a3bc112d28cecaaeca6099f237f4d5cac137e3f936b7320b9e183ea"
+  },
+  {
+   "id": 7234,
+   "slug": "ursa-news-search",
+   "intent": "NEWS_SEARCH_GENERAL",
+   "endpoint": "/v1/news-search",
+   "upstream": "Hacker News Algolia",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-news-search.yaml",
+   "yaml_sha256": "a9714618649f826d4299863d6ebb31eb61e001da65d55d8fe330d52412806b63"
+  },
+  {
+   "id": 7235,
+   "slug": "ursa-news-headlines",
+   "intent": "NEWS_HEADLINES_GENERAL",
+   "endpoint": "/v1/news-headlines",
+   "upstream": "Hacker News Algolia",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-news-headlines.yaml",
+   "yaml_sha256": "df3afb18e258fff115f266cfc7d60b20fedd7a6b8bbe80c7e158c32ddb5c2408"
+  },
+  {
+   "id": 7236,
+   "slug": "ursa-fact-check",
+   "intent": "FACT_CHECK_GENERAL",
+   "endpoint": "/v1/fact-check",
+   "upstream": "Wikipedia search",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-fact-check.yaml",
+   "yaml_sha256": "07e0f7276c84f0cd5a69317948f8f9cc253efb430d873f111e7205b58e141b6d"
+  },
+  {
+   "id": 7237,
+   "slug": "ursa-question-answering",
+   "intent": "QUESTION_ANSWERING_GENERAL",
+   "endpoint": "/v1/question-answering",
+   "upstream": "DuckDuckGo Instant Answers + Wikipedia",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-question-answering.yaml",
+   "yaml_sha256": "1aec1e61ad9b0d0a6b52bf087628634697b709cb6d32884b29230a8d5f264199"
+  },
+  {
+   "id": 7238,
+   "slug": "ursa-web-search",
+   "intent": "WEB_SEARCH_GENERAL",
+   "endpoint": "/v1/web-search",
+   "upstream": "Wikipedia full-text search",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-web-search.yaml",
+   "yaml_sha256": "94927399b9f24038c0e08ba4ee954dc6a0a7fb70714da59e1f87aab23e86f5ed"
+  },
+  {
+   "id": 7239,
+   "slug": "ursa-translation",
+   "intent": "LANGUAGE_TRANSLATION_GENERAL",
+   "endpoint": "/v1/translate",
+   "upstream": "MyMemory + Apertium translation APIs",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-translation.yaml",
+   "yaml_sha256": "8fd524525edbdde38b390b350fc1eebbaa0c9d273ceb278c03d7f61f8e2f57d5"
+  },
+  {
+   "id": 7240,
+   "slug": "ursa-sentiment-analysis",
+   "intent": "SENTIMENT_ANALYSIS_GENERAL",
+   "endpoint": "/v1/sentiment",
+   "upstream": "Local NLP in Worker",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-sentiment-analysis.yaml",
+   "yaml_sha256": "8310a4e64c2e215c72a007c3917c888cbbfe215b53e862b62c34209bf9ea335e"
+  },
+  {
+   "id": 7241,
+   "slug": "ursa-text-classification",
+   "intent": "TEXT_CLASSIFICATION_GENERAL",
+   "endpoint": "/v1/text-classify",
+   "upstream": "Local NLP in Worker",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-text-classification.yaml",
+   "yaml_sha256": "71fac0c90b71a8fa843da32f3e29a36b960f02c51b3e351d6b4d29930f7118c2"
+  },
+  {
+   "id": 7242,
+   "slug": "ursa-keyword-extraction",
+   "intent": "KEYWORD_EXTRACTION_GENERAL",
+   "endpoint": "/v1/keywords",
+   "upstream": "Local NLP in Worker",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-keyword-extraction.yaml",
+   "yaml_sha256": "0306898e9ac05f2ccba0b7449e9f2b55cb415a06237ce049e63b0fe9626bf9c1"
+  },
+  {
+   "id": 7243,
+   "slug": "ursa-entity-extraction",
+   "intent": "ENTITY_EXTRACTION_GENERAL",
+   "endpoint": "/v1/entities",
+   "upstream": "Local NLP in Worker",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-entity-extraction.yaml",
+   "yaml_sha256": "fadf4068750152b832c6cca5d5aab582cbecf2e28bd46c2b05435bae70daf55a"
+  },
+  {
+   "id": 7244,
+   "slug": "ursa-text-summarization",
+   "intent": "TEXT_SUMMARIZATION_GENERAL",
+   "endpoint": "/v1/summarize",
+   "upstream": "Local NLP in Worker",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-text-summarization.yaml",
+   "yaml_sha256": "3d2e62e1bdfba1c8a3c5ac6ba7d83eab344c933d730bc263c3dd545ec6e79041"
+  },
+  {
+   "id": 7245,
+   "slug": "ursa-grammar-check",
+   "intent": "GRAMMAR_SPELL_CHECK_GENERAL",
+   "endpoint": "/v1/grammar-check",
+   "upstream": "LanguageTool public API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-grammar-check.yaml",
+   "yaml_sha256": "7c39f3efbb4d17873d402a3ab44b9f0afeae4c30a9039be4063eecc9fe282481"
+  },
+  {
+   "id": 7246,
+   "slug": "ursa-ai-text-detection",
+   "intent": "AI_TEXT_DETECTION_GENERAL",
+   "endpoint": "/v1/ai-text-detection",
+   "upstream": "Local NLP in Worker",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-ai-text-detection.yaml",
+   "yaml_sha256": "cb8ec2d7f933f864efe9c3a789b87c6632894dad28bbf2ac3ec2d69956a89002"
+  },
+  {
+   "id": 7247,
+   "slug": "ursa-content-moderation",
+   "intent": "CONTENT_MODERATION_GENERAL",
+   "endpoint": "/v1/content-moderation",
+   "upstream": "Local NLP in Worker",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-content-moderation.yaml",
+   "yaml_sha256": "af7868bcceb330521e3d1612a26ee9b9e47b2aba1e4707314f0640f17bf2dc0e"
+  },
+  {
+   "id": 7248,
+   "slug": "ursa-semantic-similarity",
+   "intent": "SEMANTIC_SIMILARITY_GENERAL",
+   "endpoint": "/v1/semantic-similarity",
+   "upstream": "Local NLP in Worker",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-semantic-similarity.yaml",
+   "yaml_sha256": "f8a1d3047f2c345167a5b6b54856155eafd32c9d577f6f462f4faa5d43bbe94d"
+  },
+  {
+   "id": 7249,
+   "slug": "ursa-text-embedding",
+   "intent": "EMBEDDING_GENERATION_GENERAL",
+   "endpoint": "/v1/embedding",
+   "upstream": "Local NLP in Worker",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-text-embedding.yaml",
+   "yaml_sha256": "3ecdb1055461ba1b484752550a0ce90b38b9320cdb80b535c3afbd797011aeb7"
+  },
+  {
+   "id": 7250,
+   "slug": "ursa-corporate-registry",
+   "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+   "endpoint": "/v1/corporate-registry",
+   "upstream": "GLEIF LEI registry API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-corporate-registry.yaml",
+   "yaml_sha256": "9653d76307856667cf69cebd74cc925e61eda9ebfba16479f4b1d7d0d3a4b669"
+  },
+  {
+   "id": 7251,
+   "slug": "ursa-macro-indicator",
+   "intent": "MACRO_ECONOMIC_INDICATOR_GENERAL",
+   "endpoint": "/v1/macro-indicator",
+   "upstream": "World Bank API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-macro-indicator.yaml",
+   "yaml_sha256": "769545e205c890648a6e9b9342cf77c9a486c0cfb6a0d9997bfcdf390ff4773e"
+  },
+  {
+   "id": 7252,
+   "slug": "ursa-financial-data",
+   "intent": "FINANCIAL_DATA_GENERAL",
+   "endpoint": "/v1/financial-data",
+   "upstream": "CoinPaprika + alternative.me",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-financial-data.yaml",
+   "yaml_sha256": "a13a85c2c5f6b5b094debff1694ad5ff4ef6f37f99c949195e01c5faff5a13db"
+  },
+  {
+   "id": 7253,
+   "slug": "ursa-event-outcome",
+   "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+   "endpoint": "/v1/event-outcome",
+   "upstream": "Manifold Markets API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-event-outcome.yaml",
+   "yaml_sha256": "c1ed2893436621996cfd0073cf3770b09348c9b5109c9649136e040d1060e515"
+  },
+  {
+   "id": 7254,
+   "slug": "ursa-sec-filings",
+   "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+   "endpoint": "/v1/regulatory-filing",
+   "upstream": "SEC EDGAR API",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-sec-filings.yaml",
+   "yaml_sha256": "061a25efe7ff38ac49f99585b6847b3a451575d51fdbd3f528e45975c539a897"
+  },
+  {
+   "id": 7255,
+   "slug": "ursa-route-eta",
+   "intent": "ROUTE_ETA_GENERAL",
+   "endpoint": "/v1/route-eta",
+   "upstream": "OSRM + Nominatim",
+   "manifest_url": "https://ursa-miners.bossasdav1.workers.dev/manifests/ursa-route-eta.yaml",
+   "yaml_sha256": "4d95da4cb7c13862ae5783de5fdfe101517f79898cf30e0a04e0da39559deea7"
+  }
+ ]
+}
