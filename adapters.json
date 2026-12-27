@@ -1,0 +1,197 @@
+{
+ "families": {
+  "avoid_strong_champions": [
+   "CODE_REVIEW 0.966",
+   "PACKAGE_STATUS 0.958",
+   "REGRESSION_VERIFY 0.955",
+   "LANGUAGE_TRANSLATION 0.933",
+   "RESEARCH_SYNTHESIS 1.0",
+   "LIVE_PORT_CONGESTION 1.0",
+   "WASH_TRADING_DETECTION 0.9",
+   "NEWS_SEARCH 0.9"
+  ],
+  "checked": "2026-12-26",
+  "note": "All judgment class. Order = training priority. champion_score null = no canonical adapter, opponent is foundation alone. Pool eligible = hidden competition material available.",
+  "reserves": [
+   {
+    "champion_score": 0.667,
+    "family": "MINING_HASHPRICE_VERIFY",
+    "pending": 3,
+    "pool_eligible": 2410
+   },
+   {
+    "champion_score": 0.667,
+    "family": "VULNERABILITY_TRIAGE",
+    "pending": 3,
+    "pool_eligible": 6954
+   },
+   {
+    "champion_score": null,
+    "family": "THREAT_IP_REPUTATION",
+    "pending": 2,
+    "pool_eligible": 1852
+   },
+   {
+    "champion_score": null,
+    "family": "ONCHAIN_TX_LOOKUP",
+    "pending": 1,
+    "pool_eligible": 4399
+   },
+   {
+    "champion_score": 0.792,
+    "family": "SOCIAL_BOT_DETECTION",
+    "pending": 3,
+    "pool_eligible": 251
+   },
+   {
+    "champion_score": null,
+    "family": "CHAT_COMPLETION",
+    "pending": 2,
+    "pool_eligible": 449
+   },
+   {
+    "champion_score": null,
+    "family": "CLOUD_RESOURCE_USAGE",
+    "pending": 2,
+    "pool_eligible": 564
+   },
+   {
+    "champion_score": null,
+    "family": "CREDIT_SCORE_VERIFY",
+    "pending": 3,
+    "pool_eligible": 471
+   }
+  ],
+  "source": "GET https://devnode.telegraphprotocol.com/api/wasm (2153 registrations, 96 champions) + evalpool-status-20261226.json",
+  "targets": [
+   {
+    "champion_score": null,
+    "family": "WEATHER_FORECAST_VERIFY",
+    "pending": 0,
+    "pool_eligible": 7669,
+    "why": "No champion, zero pending candidates, biggest pool, 5 missions. Beat foundation only."
+   },
+   {
+    "champion_score": null,
+    "family": "ENTITY_EXTRACTION",
+    "pending": 2,
+    "pool_eligible": 1619,
+    "why": "No champion; programmatic pairs trivial (entities in text)."
+   },
+   {
+    "champion_score": null,
+    "family": "SEMANTIC_SIMILARITY",
+    "pending": 2,
+    "pool_eligible": 1619,
+    "why": "No champion; paraphrase pairs easy, low quarantine."
+   },
+   {
+    "champion_score": null,
+    "family": "KEYWORD_EXTRACTION",
+    "pending": 2,
+    "pool_eligible": 696,
+    "why": "No champion; extractive ground truth."
+   },
+   {
+    "champion_score": null,
+    "family": "TASK_COMPLETION",
+    "pending": 1,
+    "pool_eligible": 424,
+    "why": "No champion, 1 pending, clean pool (22 quarantine)."
+   },
+   {
+    "champion_score": null,
+    "family": "AGENT_TASK",
+    "pending": 2,
+    "pool_eligible": 426,
+    "why": "No champion, clean pool."
+   },
+   {
+    "champion_score": null,
+    "family": "RETURN_POLICY_VERIFY",
+    "pending": 2,
+    "pool_eligible": 511,
+    "why": "No champion; policy-text pairs programmatic."
+   },
+   {
+    "champion_score": null,
+    "family": "CARRIER_SERVICEABILITY",
+    "pending": 3,
+    "pool_eligible": 458,
+    "why": "No champion; Business mission; ZIP/service rules programmatic."
+   },
+   {
+    "champion_score": null,
+    "family": "SHIP_RATE_ETA",
+    "pending": 3,
+    "pool_eligible": 305,
+    "why": "No champion; computed rate/ETA pairs; 4 missions."
+   },
+   {
+    "champion_score": null,
+    "family": "TEXT_CLASSIFICATION",
+    "pending": 2,
+    "pool_eligible": 1345,
+    "why": "No champion; labeled-text pairs easy at volume."
+   },
+   {
+    "champion_score": null,
+    "family": "FINANCIAL_DATA",
+    "pending": 2,
+    "pool_eligible": 4097,
+    "why": "No champion, huge pool; prior candidates failed 70% public-pair floor, so quality pairs matter."
+   },
+   {
+    "champion_score": null,
+    "family": "EVENT_OUTCOME_RESOLUTION",
+    "pending": 2,
+    "pool_eligible": 2360,
+    "why": "No champion; Web3 mission."
+   },
+   {
+    "champion_score": 0.655,
+    "family": "ROUTE_ETA",
+    "pending": 1,
+    "pool_eligible": 932,
+    "why": "Weakest judgment champion with missions; computed ETA pairs."
+   },
+   {
+    "champion_score": 0.68,
+    "family": "PLAGIARISM_DETECTION",
+    "pending": 2,
+    "pool_eligible": 1604,
+    "why": "Weak champion, near-zero quarantine (12)."
+   },
+   {
+    "champion_score": 0.692,
+    "family": "CODE_PATCH_VERIFY",
+    "pending": 3,
+    "pool_eligible": 1015,
+    "why": "Weak champion; reuse code pairs from material track."
+   },
+   {
+    "champion_score": 0.72,
+    "family": "MEDIA_FORENSIC_VERIFY",
+    "pending": 1,
+    "pool_eligible": 229,
+    "why": "Weak champion, thin pool = our material can dominate; Conflict/Consumer missions."
+   },
+   {
+    "champion_score": 0.727,
+    "family": "CODE_GENERATION",
+    "pending": 1,
+    "pool_eligible": 720,
+    "why": "Weak champion, cleanest pool (8 quarantine); reuse code pairs."
+   },
+   {
+    "champion_score": 0.767,
+    "family": "LIQUIDITY_DEPTH_VERIFY",
+    "pending": 1,
+    "pool_eligible": 1454,
+    "why": "Weak-ish champion, clean pool, 5 missions incl Exchange."
+   }
+  ]
+ },
+ "pairs_per_family": 1000,
+ "status": "pilot dataset gate failed (surface probe), data regenerated, batch training on free Kaggle GPU"
+}
