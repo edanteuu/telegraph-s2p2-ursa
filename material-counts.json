@@ -1,0 +1,211 @@
+{
+ "checked_at_utc": "2026-12-27T04:36:41.503105+00:00",
+ "submitter": "0x880796874275bb272e0Ae72d32e5978416c007a6",
+ "per_intent": {
+  "MEDIA_FORENSIC_VERIFY_GENERAL": {
+   "count": 180,
+   "api_count": 180,
+   "status": {
+    "quarantine": 180
+   },
+   "reason": {
+    "material_check_pending": 180
+   }
+  },
+  "IMAGE_CAPTIONING_GENERAL": {
+   "count": 190,
+   "api_count": 190,
+   "status": {
+    "quarantine": 129,
+    "admitted": 61
+   },
+   "reason": {
+    "material_check_pending": 93,
+    "needs_review": 36,
+    "None": 61
+   }
+  },
+  "SOCIAL_BOT_DETECTION_GENERAL": {
+   "count": 200,
+   "api_count": 200,
+   "status": {
+    "quarantine": 200
+   },
+   "reason": {
+    "material_check_pending": 200
+   }
+  },
+  "LIVE_PORT_CONGESTION_GENERAL": {
+   "count": 220,
+   "api_count": 220,
+   "status": {
+    "quarantine": 220
+   },
+   "reason": {
+    "material_check_pending": 220
+   }
+  },
+  "PACKAGE_STATUS_GENERAL": {
+   "count": 230,
+   "api_count": 230,
+   "status": {
+    "quarantine": 230
+   },
+   "reason": {
+    "material_check_pending": 230
+   }
+  },
+  "DELIVERY_WINDOW_VERIFY_GENERAL": {
+   "count": 240,
+   "api_count": 240,
+   "status": {
+    "quarantine": 240
+   },
+   "reason": {
+    "needs_review": 240
+   }
+  },
+  "SHIP_RATE_ETA_GENERAL": {
+   "count": 245,
+   "api_count": 245,
+   "status": {
+    "quarantine": 245
+   },
+   "reason": {
+    "material_check_pending": 245
+   }
+  },
+  "SKU_IN_STOCK_GENERAL": {
+   "count": 260,
+   "api_count": 260,
+   "status": {
+    "quarantine": 260
+   },
+   "reason": {
+    "material_check_pending": 260
+   }
+  },
+  "VESSEL_TELEMETRY_VERIFY_GENERAL": {
+   "count": 270,
+   "api_count": 270,
+   "status": {
+    "quarantine": 270
+   },
+   "reason": {
+    "material_check_pending": 270
+   }
+  },
+  "DATACENTER_TELEMETRY_VERIFY_GENERAL": {
+   "count": 285,
+   "api_count": 285,
+   "status": {
+    "eligible": 103,
+    "quarantine": 182
+   },
+   "reason": {
+    "None": 103,
+    "needs_review": 182
+   }
+  },
+  "NEWS_SEARCH_GENERAL": {
+   "count": 310,
+   "api_count": 310,
+   "status": {
+    "quarantine": 310
+   },
+   "reason": {
+    "material_check_pending": 310
+   }
+  },
+  "LIVE_SHELF_PRICE_GENERAL": {
+   "count": 325,
+   "api_count": 325,
+   "status": {
+    "quarantine": 325
+   },
+   "reason": {
+    "material_check_pending": 325
+   }
+  },
+  "REGRESSION_VERIFY_GENERAL": {
+   "count": 330,
+   "api_count": 330,
+   "status": {
+    "quarantine": 330
+   },
+   "reason": {
+    "material_check_pending": 330
+   }
+  },
+  "CODE_GENERATION_GENERAL": {
+   "count": 550,
+   "api_count": 550,
+   "status": {
+    "eligible": 503,
+    "quarantine": 47
+   },
+   "reason": {
+    "None": 503,
+    "needs_review": 47
+   }
+  },
+  "CODE_REVIEW_GENERAL": {
+   "count": 520,
+   "api_count": 520,
+   "status": {
+    "quarantine": 163,
+    "eligible": 316,
+    "rejected": 41
+   },
+   "reason": {
+    "needs_review": 158,
+    "None": 316,
+    "off_intent": 41,
+    "material_check_pending": 5
+   }
+  },
+  "WASH_TRADING_DETECTION_GENERAL": {
+   "count": 450,
+   "api_count": 450,
+   "status": {
+    "quarantine": 450
+   },
+   "reason": {
+    "material_check_pending": 450
+   }
+  },
+  "RESEARCH_SYNTHESIS_GENERAL": {
+   "count": 400,
+   "api_count": 400,
+   "status": {
+    "quarantine": 400
+   },
+   "reason": {
+    "material_check_pending": 400
+   }
+  },
+  "LANGUAGE_TRANSLATION_GENERAL": {
+   "count": 400,
+   "api_count": 400,
+   "status": {
+    "quarantine": 400
+   },
+   "reason": {
+    "material_check_pending": 400
+   }
+  }
+ },
+ "total_status": {
+  "quarantine": 4581,
+  "admitted": 61,
+  "eligible": 922,
+  "rejected": 41
+ },
+ "total_reason": {
+  "material_check_pending": 3918,
+  "needs_review": 663,
+  "None": 983,
+  "off_intent": 41
+ },
+ "total_rows": 5605
+}
